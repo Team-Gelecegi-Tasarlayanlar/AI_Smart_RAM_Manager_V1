@@ -1,0 +1,388 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations language="en" name="English">
+    <!-- App and Title Bar -->
+    <string key="app.title">AI Smart RAM Manager</string>
+    <string key="titlebar.search_placeholder">Search by name, publisher, or PID</string>
+    <string key="titlebar.search_tooltip">Filters the list by name, publisher, or PID</string>
+    <string key="titlebar.search_clear">Clear search</string>
+    <string key="titlebar.minimize">Minimize</string>
+    <string key="titlebar.maximize">Maximize / Restore</string>
+    <string key="titlebar.close">Close</string>
+
+    <!-- Left Navigation Sidebar -->
+    <string key="sidebar.toggle_tooltip">Collapse / expand menu</string>
+    <string key="nav.processes">Processes</string>
+    <string key="nav.performance">Performance</string>
+    <string key="nav.ai">AI</string>
+    <string key="nav.startup">Startup Apps</string>
+    <string key="nav.settings">Settings</string>
+
+    <!-- Settings Page and Section Headers -->
+    <string key="settings.title">Settings</string>
+    <string key="settings.search.placeholder">Search settings...</string>
+    <string key="settings.search.clear">Clear search</string>
+    <string key="settings.search.empty">No matching settings found</string>
+    <string key="settings.section.appearance">Appearance</string>
+    <string key="settings.section.ai">AI Intervention &amp; Memory Thresholds</string>
+    <string key="settings.section.security">Security, Blacklist &amp; Protection</string>
+    <string key="settings.section.system">System Integration &amp; Notifications</string>
+    <string key="settings.section.data">Telemetry &amp; Data Management</string>
+    <string key="settings.section.reset">Reset Actions</string>
+
+    <!-- Section 1: Appearance -->
+    <string key="settings.language.title">Application language</string>
+    <string key="settings.language.desc">Select the UI display language loaded from XML locale files.</string>
+
+    <string key="settings.theme.title">Theme mode</string>
+    <string key="settings.theme.desc">Choose dark, light, or operating system theme for the interface.</string>
+    <string key="option.theme.dark">Dark</string>
+    <string key="option.theme.light">Light</string>
+    <string key="option.theme.system">System</string>
+
+    <string key="settings.window_hover_border.title">Window button hover border</string>
+    <string key="settings.window_hover_border.desc">Highlights the outer window border in red on Close hover and blue on Minimize/Maximize hover.</string>
+
+    <string key="settings.accent.title">Accent color</string>
+    <string key="settings.accent.desc">Choose Task Manager green, auto OS accent (Windows/GNOME/KDE), or a custom color wheel pick.</string>
+    <string key="option.accent.task_manager_green">Task Manager Green (#4CC24E)</string>
+    <string key="option.accent.system_auto">System Accent (Auto)</string>
+    <string key="option.accent.windows_default">Windows Default (#0078D4)</string>
+    <string key="option.accent.gnome_default">GNOME Default (#3584E4)</string>
+    <string key="option.accent.kde_default">KDE Default (#3DAEE9)</string>
+    <string key="option.accent.custom">Custom (Color Wheel)</string>
+    <string key="settings.accent.open_wheel">Open color wheel</string>
+    <string key="dialog.color_wheel.title">Color Wheel</string>
+    <string key="dialog.color_wheel.brightness">Brightness</string>
+    <string key="dialog.color_wheel.hex">HEX</string>
+    <string key="dialog.color_wheel.ok">Apply</string>
+    <string key="dialog.color_wheel.cancel">Cancel</string>
+    <string key="accent.green">Green (Default)</string>
+    <string key="accent.blue">Blue</string>
+
+    <string key="settings.animations.title">Panel and transition animations</string>
+    <string key="settings.animations.desc">Uses smooth animations for tab transitions, accordion expansion, and switch toggles.</string>
+
+    <!-- Section 2: AI Intervention & Memory Thresholds -->
+    <string key="settings.intervention.title">Intervention mode (excluding OOM)</string>
+    <string key="settings.intervention.desc">Choose prompt approval, automatic closing, or never closing apps when memory rises.</string>
+    <string key="option.intervention.ask_user">Ask User</string>
+    <string key="option.intervention.auto">Automatic</string>
+    <string key="option.intervention.never_close">Never Close</string>
+
+    <string key="settings.ram_warning.title">RAM warning threshold (%)</string>
+    <string key="settings.ram_warning.desc">Above this percentage, the AI engine begins evaluating closable processes.</string>
+
+    <string key="settings.ram_critical.title">RAM critical / OOM threshold (%)</string>
+    <string key="settings.ram_critical.desc">Upper limit that triggers emergency protection to prevent system lockups.</string>
+
+    <string key="settings.sensitivity.title">AI sensitivity mode</string>
+    <string key="settings.sensitivity.desc">Responsiveness level for anomaly scoring and memory growth trend analysis.</string>
+    <string key="option.sensitivity.conservative">Conservative</string>
+    <string key="option.sensitivity.balanced">Balanced</string>
+    <string key="option.sensitivity.aggressive">Aggressive</string>
+
+    <string key="settings.idle.title">Background idle duration</string>
+    <string key="settings.idle.desc">How long an app must stay idle in the background before becoming a close candidate.</string>
+    <string key="option.idle.10">10 min</string>
+    <string key="option.idle.30">30 min</string>
+    <string key="option.idle.60">1 hour</string>
+
+    <string key="settings.scan.title">Scan interval</string>
+    <string key="settings.scan.desc">Controls how often process and memory metrics are refreshed in the background.</string>
+    <string key="option.scan.1">1 sec</string>
+    <string key="option.scan.2">2 sec</string>
+    <string key="option.scan.5">5 sec</string>
+
+    <!-- Section 3: Security, Blacklist & Protection -->
+    <string key="settings.blacklist.title">Blacklist (priority close candidates)</string>
+    <string key="settings.blacklist.desc">When enabled, listed applications are prioritized under memory pressure.</string>
+    <string key="settings.blacklist.placeholder">e.g. discord.exe or spotify</string>
+
+    <string key="settings.whitelist.title">Whitelist (never close)</string>
+    <string key="settings.whitelist.desc">Add your own applications that should never be closed. Critical system processes are protected automatically in the background.</string>
+    <string key="settings.whitelist.placeholder">e.g. code.exe or obs64.exe</string>
+    <string key="settings.whitelist.empty">No user-added applications yet.</string>
+
+    <string key="accordion.add">Add</string>
+    <string key="accordion.remove">Remove</string>
+    <string key="accordion.empty">No applications added yet.</string>
+    <string key="accordion.item_count">({count} items)</string>
+
+    <string key="settings.protect.title">System and active window protection</string>
+    <string key="settings.protect.desc">Protects core OS processes and the currently focused window from termination.</string>
+
+    <string key="settings.termination.title">Termination method</string>
+    <string key="settings.termination.desc">Choose graceful shutdown before kill or immediate forced termination.</string>
+    <string key="option.termination.graceful_then_kill">Graceful Terminate → Kill</string>
+    <string key="option.termination.direct_kill">Direct Kill</string>
+
+    <!-- Section 4: System Integration & Notifications -->
+    <string key="settings.startup_tab.title">Startup page</string>
+    <string key="settings.startup_tab.desc">Choose whether the app opens on the last used tab or directly on the Processes tab at launch.</string>
+    <string key="option.startup_tab.last_used">Last Used Tab</string>
+    <string key="option.startup_tab.processes">Processes</string>
+
+    <string key="settings.start_os.title">Start with operating system</string>
+    <string key="settings.start_os.desc">Automatically launches AI Smart RAM Manager in the background on login.</string>
+
+    <string key="settings.tray.title">Minimize to system tray</string>
+    <string key="settings.tray.desc">Keeps the app running in the system tray instead of exiting when closed.</string>
+
+    <string key="settings.gaming.title">Gaming / fullscreen mode</string>
+    <string key="settings.gaming.desc">Silences notifications and reduces scan load during fullscreen games or presentations.</string>
+
+    <string key="settings.notifications.title">Notification preferences</string>
+    <string key="settings.notifications.desc">Select how AI memory alerts and close suggestions are displayed.</string>
+    <string key="option.notifications.desktop_toast">Desktop Toast</string>
+    <string key="option.notifications.in_app">In-App</string>
+    <string key="option.notifications.silent">Silent</string>
+
+    <!-- Section 5: Telemetry & Data Management -->
+    <string key="settings.telemetry.title">Telemetry permission</string>
+    <string key="settings.telemetry.desc">Allow storing app memory analytics for local learning statistics.</string>
+
+    <string key="settings.retention.title">Local log retention</string>
+    <string key="settings.retention.desc">Automatic cleanup period for locally stored analysis and action logs.</string>
+    <string key="option.retention.7d">7 Days</string>
+    <string key="option.retention.30d">30 Days</string>
+    <string key="option.retention.unlimited">Unlimited</string>
+
+    <!-- Reset Buttons and Dialogs -->
+    <string key="settings.reset_all_btn">Reset Settings to Defaults</string>
+    <string key="settings.reset_ai_btn">Reset AI Data</string>
+    <string key="settings.reset_ai_done">AI learning and local telemetry data have been cleared.</string>
+    <string key="dialog.reset_all.title">Reset Settings</string>
+    <string key="dialog.reset_all.body">All settings will be restored to defaults. Do you want to continue?</string>
+    <string key="dialog.reset_ai.title">Reset AI Data</string>
+    <string key="dialog.reset_ai.body">Learned memory usage history and analysis statistics will be cleared. Do you want to continue?</string>
+
+    <!-- Processes View (Pattern A) -->
+    <string key="processes.title">Processes</string>
+    <string key="processes.new_task">Run New Task</string>
+    <string key="processes.end_task">End Task</string>
+    <string key="processes.force_kill">Force Kill</string>
+    <string key="processes.refresh">Refresh</string>
+    <string key="processes.open_location">Open File Location</string>
+    <string key="processes.col.name">Name</string>
+    <string key="processes.col.pid">PID</string>
+    <string key="processes.col.publisher">Publisher</string>
+    <string key="processes.col.status">Status</string>
+    <string key="processes.col.cpu">CPU</string>
+    <string key="processes.col.memory">Memory</string>
+    <string key="processes.col.disk">Disk</string>
+    <string key="processes.col.network">Network</string>
+    <string key="processes.col.gpu">GPU</string>
+    <string key="processes.group.apps">Apps</string>
+    <string key="processes.group.background">Background Processes</string>
+    <string key="processes.summary">{count} processes  •  CPU: {cpu}%  •  Memory: {mem}% ({used} / {total} GB)  •  Disk: {disk} MB/s  •  Network: {net} Mbps  •  GPU: {gpu}</string>
+    <string key="processes.tooltip.pid">PID</string>
+    <string key="processes.tooltip.path">Path</string>
+    <string key="processes.msg.launched">Started {cmd} (PID {pid}).</string>
+    <string key="processes.msg.terminated">Terminated {name} (PID {pid}).</string>
+    <string key="processes.msg.access_denied">Could not end {name} (PID {pid}): Access denied (administrator rights may be required).</string>
+    <string key="processes.msg.not_found">{name} (PID {pid}) is no longer running.</string>
+    <string key="processes.msg.no_file_location">No accessible executable path found for this process.</string>
+    <string key="processes.msg.run_dialog_failed">Could not open the system Run dialog.</string>
+    <string key="processes.run_fallback.title">Run Task</string>
+    <string key="processes.run_fallback.prompt">Enter command to run:</string>
+    <string key="processes.protect.title">Protected Process Warning</string>
+    <string key="processes.protect.body">"{name}" (PID {pid}) is a protected system or whitelisted process ({reason}). Do you still want to terminate it?</string>
+    <string key="processes.protect.reason.critical_system">Critical system process</string>
+    <string key="processes.protect.reason.whitelist">Whitelisted application</string>
+    <string key="processes.protect.reason.active_window">Active focused window</string>
+    <string key="processes.protect.reason.self">Current application</string>
+
+    <!-- Performance & AI View (Pattern B) -->
+    <string key="performance.title">Performance</string>
+    <string key="performance.resource.cpu">CPU</string>
+    <string key="performance.resource.memory">Memory</string>
+    <string key="performance.resource.disk">Disk</string>
+    <string key="performance.resource.network">Network</string>
+    <string key="performance.resource.gpu">GPU</string>
+    <string key="performance.time_60s">60 seconds</string>
+    <string key="performance.unit.kb_s">KB/s</string>
+    <string key="performance.unit.mb_s">MB/s</string>
+    <string key="performance.unit.kbit_s">Kbps</string>
+    <string key="performance.unit.mbit_s">Mbps</string>
+    <string key="performance.bool.yes">Yes</string>
+    <string key="performance.bool.no">No</string>
+    <string key="performance.virt.enabled">Enabled</string>
+    <string key="performance.virt.disabled">Disabled</string>
+    <string key="performance.virt.unknown">—</string>
+    <string key="performance.metric.in_use">In Use</string>
+    <string key="performance.metric.available">Available</string>
+    <string key="performance.metric.ai_candidate">AI Saving Candidate</string>
+    <string key="performance.cpu.utilization">Utilization</string>
+    <string key="performance.cpu.speed">Speed</string>
+    <string key="performance.cpu.processes">Processes</string>
+    <string key="performance.cpu.threads">Threads</string>
+    <string key="performance.cpu.handles">Handles</string>
+    <string key="performance.cpu.uptime">Up time</string>
+    <string key="performance.cpu.base_speed">Base speed</string>
+    <string key="performance.cpu.sockets">Sockets</string>
+    <string key="performance.cpu.cores">Cores</string>
+    <string key="performance.cpu.logical">Logical processors</string>
+    <string key="performance.cpu.virtualization">Virtualization</string>
+    <string key="performance.mem.composition">Memory composition</string>
+    <string key="performance.mem.composition_tooltip">In use: {used} GB  •  Cached: {cached} GB  •  Free: {free} GB</string>
+    <string key="performance.mem.committed">Committed</string>
+    <string key="performance.mem.cached">Cached</string>
+    <string key="performance.mem.paged_pool">Paged pool</string>
+    <string key="performance.mem.nonpaged_pool">Non-paged pool</string>
+    <string key="performance.mem.speed">Speed</string>
+    <string key="performance.mem.slots">Slots used</string>
+    <string key="performance.mem.form_factor">Form factor</string>
+    <string key="performance.mem.total_capacity">Total capacity</string>
+    <string key="performance.disk.active_time">Active time</string>
+    <string key="performance.disk.transfer_rate">Disk transfer rate</string>
+    <string key="performance.disk.read_speed">Read speed</string>
+    <string key="performance.disk.write_speed">Write speed</string>
+    <string key="performance.disk.capacity">Capacity</string>
+    <string key="performance.disk.formatted">Formatted</string>
+    <string key="performance.disk.system_disk">System disk</string>
+    <string key="performance.disk.type">Type</string>
+    <string key="performance.disk.mini_summary">{type} • {pct}%</string>
+    <string key="performance.net.send">Send</string>
+    <string key="performance.net.receive">Receive</string>
+    <string key="performance.net.adapter">Adapter name</string>
+    <string key="performance.net.conn_type">Connection type</string>
+    <string key="performance.net.ipv4">IPv4 address</string>
+    <string key="performance.net.ipv6">IPv6 address</string>
+    <string key="performance.net.ssid">SSID</string>
+    <string key="performance.net.signal">Signal strength</string>
+    <string key="performance.gpu.3d">3D</string>
+    <string key="performance.gpu.copy">Copy</string>
+    <string key="performance.gpu.encode">Video Encode</string>
+    <string key="performance.gpu.decode">Video Decode</string>
+    <string key="performance.gpu.dedicated">Dedicated GPU memory</string>
+    <string key="performance.gpu.shared">Shared GPU memory</string>
+    <string key="performance.gpu.utilization">Utilization</string>
+    <string key="performance.gpu.temperature">GPU Temperature</string>
+    <string key="performance.gpu.driver_version">Driver version</string>
+    <string key="performance.gpu.driver_date">Driver date</string>
+
+    <!-- AI Classification & Cleanup View -->
+    <string key="ai.title">AI</string>
+    <string key="ai.mode.label">Mode</string>
+    <string key="ai.mode.ask_user">Ask User</string>
+    <string key="ai.mode.auto">Automatic</string>
+    <string key="ai.mode.never_close">Never Close</string>
+    <string key="ai.action.clean_recommended">Clean Recommended</string>
+    <string key="ai.action.end_selected">End Selected</string>
+    <string key="ai.action.refresh">Refresh</string>
+    <string key="ai.view.live">Running Processes</string>
+    <string key="ai.view.catalog">Database</string>
+    <string key="ai.filter.all">All</string>
+    <string key="ai.class.untouchable">Untouchable</string>
+    <string key="ai.class.essential">Essential</string>
+    <string key="ai.class.unnecessary">Unnecessary (Suggested)</string>
+    <string key="ai.class.unknown">Unknown</string>
+    <string key="ai.card.reclaimable">Reclaimable: {mb} MB</string>
+    <string key="ai.col.app">Application</string>
+    <string key="ai.col.pid">PID</string>
+    <string key="ai.col.process_names">Process Names</string>
+    <string key="ai.col.company">Company</string>
+    <string key="ai.col.classification">Classification</string>
+    <string key="ai.col.memory">Memory</string>
+    <string key="ai.col.reason">Reason</string>
+    <string key="ai.summary">{total} processes  •  Untouchable: {untouchable}  •  Essential: {essential}  •  Unnecessary: {unnecessary} ({mb} MB reclaimable)</string>
+    <string key="ai.summary.catalog">{total} database entries ({untouchable} untouchable, {essential} essential, {unnecessary} unnecessary)</string>
+    <string key="ai.msg.none_recommended">No unnecessary apps recommended to close.</string>
+    <string key="ai.msg.never_close_hint">Never Close mode active: automatic closing and close suggestions are disabled outside critical OOM events.</string>
+    <string key="ai.msg.untouchable_blocked">"{name}" is classified as untouchable; AI will never terminate it.</string>
+    <string key="ai.msg.cleaned">Closed {count} unnecessary processes (~{mb} MB freed).</string>
+    <string key="ai.msg.cleaned_partial">Closed {count} processes (~{mb} MB); {failed} could not be closed due to permissions or protection.</string>
+    <string key="ai.msg.terminated">Closed {name} (PID {pid}).</string>
+    <string key="ai.engine.oom_title">Emergency OOM Memory Protection</string>
+    <string key="ai.engine.oom_body">Critical memory threshold exceeded: closed {count} unnecessary processes (~{mb} MB).</string>
+    <string key="ai.engine.auto_title">Automatic Memory Cleanup</string>
+    <string key="ai.engine.auto_body">Closed {count} unnecessary background processes (~{mb} MB).</string>
+    <string key="ai.engine.prompt_title">High Memory Usage</string>
+    <string key="ai.engine.prompt_body">Memory usage is at {ram}%. Close {count} unnecessary processes to free ~{mb} MB?</string>
+    <string key="ai.engine.approve">Approve &amp; Clean</string>
+    <string key="ai.engine.dismiss">Dismiss</string>
+    <string key="ai.view.history">Intervention History</string>
+    <string key="ai.reclaimed.badge">Reclaimed: {mb} MB ({count} actions)</string>
+    <string key="ai.history.col.time">Time</string>
+    <string key="ai.history.col.trigger">Trigger</string>
+    <string key="ai.history.col.processes">Closed Processes</string>
+    <string key="ai.history.col.freed">Reclaimed</string>
+    <string key="ai.history.col.status">Status</string>
+    <string key="ai.history.empty">No automatic or OOM interventions recorded yet.</string>
+    <string key="ai.history.trigger.oom_critical">Emergency OOM</string>
+    <string key="ai.history.trigger.auto">Automatic</string>
+    <string key="ai.history.trigger.ask_user">Approved</string>
+    <string key="ai.history.status.ok">Completed</string>
+    <string key="ai.history.status.partial">{failed} failed</string>
+    <string key="ai.dialog.approval.title">High RAM Intervention Approval</string>
+    <string key="ai.dialog.approval.subtitle">Memory usage is at {ram}%. Closing the {count} unnecessary processes below can reclaim ~{mb} MB.</string>
+    <string key="ai.dialog.approval.approve_btn">Approve &amp; Close</string>
+    <string key="ai.dialog.approval.dismiss_btn">Dismiss</string>
+    <string key="ai.dialog.approval.details_btn">Details</string>
+    <string key="pm.msg.terminated">Terminated {name} (PID {pid}).</string>
+    <string key="pm.msg.force_terminated">Force-terminated {name} (PID {pid}).</string>
+    <string key="pm.msg.not_found">{name} (PID {pid}) is no longer running.</string>
+    <string key="pm.msg.access_denied">Could not end {name} (PID {pid}): Access denied (administrator rights may be required).</string>
+    <string key="pm.msg.error">Could not end {name} (PID {pid}): {error}</string>
+    <string key="ai.dialog.confirm_clean.title">AI Memory Cleanup Confirmation</string>
+    <string key="ai.dialog.confirm_clean.body">The following {count} unnecessary processes will be closed to free approximately {mb} MB:\n\n{names}\n\nDo you want to continue?</string>
+    <string key="ai.action.update_db">Update Database</string>
+
+    <!-- Database Update Statuses (SHA-256) -->
+    <string key="db.update.card.title">Application database updates</string>
+    <string key="db.update.card.desc">Checks the GitHub repository SHA-256 digest to keep the local classification database up to date.</string>
+    <string key="db.update.btn">Check / Update</string>
+    <string key="db.update.status.idle">Not checked</string>
+    <string key="db.update.status.checking">Checking...</string>
+    <string key="db.update.status.downloading">Downloading...</string>
+    <string key="db.update.status.up_to_date">Database up to date</string>
+    <string key="db.update.status.updated">Updated ({count} entries)</string>
+    <string key="db.update.status.network_error">Connection error</string>
+    <string key="db.update.status.hash_mismatch">Verification error (SHA-256)</string>
+    <string key="db.update.status.invalid_data">Invalid database file</string>
+    <string key="db.update.status.write_error">Write error</string>
+    <string key="db.update.msg.downloading">Downloading database from GitHub...</string>
+    <string key="db.update.msg.download_failed_retry">Database could not be downloaded, try again</string>
+    <string key="db.update.tooltip.source">Source: {url}</string>
+
+    <!-- Startup Apps View (Pattern A) -->
+    <string key="startup.title">Startup Apps</string>
+    <string key="startup.enable">Enable</string>
+    <string key="startup.disable">Disable</string>
+    <string key="startup.open_location">Open File Location</string>
+    <string key="startup.refresh">Refresh</string>
+    <string key="startup.col.name">Name</string>
+    <string key="startup.col.publisher">Publisher</string>
+    <string key="startup.col.status">Status</string>
+    <string key="startup.col.impact">Startup Impact</string>
+    <string key="startup.status.enabled">Enabled</string>
+    <string key="startup.status.disabled">Disabled</string>
+    <string key="startup.impact.high">High</string>
+    <string key="startup.impact.medium">Medium</string>
+    <string key="startup.impact.low">Low</string>
+    <string key="startup.impact.none">Not measured</string>
+    <string key="startup.summary">{total} startup apps ({enabled} enabled, {disabled} disabled)</string>
+    <string key="startup.empty">No startup applications found.</string>
+    <string key="startup.no_file_location">No accessible file path found for this item.</string>
+    <string key="startup.admin_required_hint">Run the application as administrator to modify this system-wide (HKLM) entry.</string>
+    <string key="startup.tooltip.source">Source</string>
+    <string key="startup.tooltip.command">Command</string>
+    <string key="startup.loading">Scanning startup applications...</string>
+    <string key="startup.msg.enabled">{name} enabled.</string>
+    <string key="startup.msg.disabled">{name} disabled.</string>
+    <string key="startup.msg.uwp_denied">Could not update UWP startup state (access denied): {error}</string>
+    <string key="startup.msg.uwp_error">Could not update UWP startup state: {error}</string>
+    <string key="startup.msg.invalid_entry">Invalid Windows startup entry.</string>
+    <string key="startup.msg.update_error">Could not update startup state: {error}</string>
+    <string key="startup.msg.invalid_xdg">Invalid XDG Autostart entry.</string>
+    <string key="startup.msg.read_error">Could not read desktop entry file: {error}</string>
+    <string key="startup.msg.write_error">Could not write startup entry file: {error}</string>
+
+    <!-- System Tray & Notifications -->
+    <string key="tray.show">Show</string>
+    <string key="tray.hide">Hide</string>
+    <string key="tray.quit">Quit</string>
+    <string key="tray.minimized_title">AI Smart RAM Manager</string>
+    <string key="tray.minimized_body">The application continues running in the system tray.</string>
+    <string key="notify.close">Dismiss</string>
+</translations>

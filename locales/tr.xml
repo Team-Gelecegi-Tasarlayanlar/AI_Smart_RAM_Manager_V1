@@ -1,0 +1,388 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations language="tr" name="Türkçe">
+    <!-- Uygulama ve Başlık Çubuğu -->
+    <string key="app.title">AI Smart RAM Manager</string>
+    <string key="titlebar.search_placeholder">Ad, yayımcı veya PID yazarak arayın</string>
+    <string key="titlebar.search_tooltip">Listeyi ada, yayımcıya veya PID numarasına göre filtreler</string>
+    <string key="titlebar.search_clear">Aramayı temizle</string>
+    <string key="titlebar.minimize">Simge durumuna küçült</string>
+    <string key="titlebar.maximize">Ekranı kapla / Geri yükle</string>
+    <string key="titlebar.close">Kapat</string>
+
+    <!-- Sol Gezinme Menüsü -->
+    <string key="sidebar.toggle_tooltip">Menüyü daralt / genişlet</string>
+    <string key="nav.processes">İşlemler</string>
+    <string key="nav.performance">Performans</string>
+    <string key="nav.ai">AI</string>
+    <string key="nav.startup">Başlangıç Uygulamaları</string>
+    <string key="nav.settings">Ayarlar</string>
+
+    <!-- Ayarlar Sayfa ve Bölüm Başlıkları -->
+    <string key="settings.title">Ayarlar</string>
+    <string key="settings.search.placeholder">Ayarlarda ara...</string>
+    <string key="settings.search.clear">Aramayı temizle</string>
+    <string key="settings.search.empty">Eşleşen ayar bulunamadı</string>
+    <string key="settings.section.appearance">Görünüm</string>
+    <string key="settings.section.ai">AI Müdahale &amp; Bellek Eşikleri</string>
+    <string key="settings.section.security">Güvenlik, Kara Liste &amp; Koruma</string>
+    <string key="settings.section.system">Sistem Entegrasyonu &amp; Bildirimler</string>
+    <string key="settings.section.data">Telemetri &amp; Veri Yönetimi</string>
+    <string key="settings.section.reset">Sıfırlama İşlemleri</string>
+
+    <!-- Bölüm 1: Görünüm -->
+    <string key="settings.language.title">Uygulama dili</string>
+    <string key="settings.language.desc">Arayüz metinlerinin gösterileceği dili XML dil paketlerinden seçin.</string>
+
+    <string key="settings.theme.title">Tema modu</string>
+    <string key="settings.theme.desc">Uygulama arayüzü için koyu, açık veya işletim sistemi teması seçin.</string>
+    <string key="option.theme.dark">Koyu</string>
+    <string key="option.theme.light">Açık</string>
+    <string key="option.theme.system">Sistem</string>
+
+    <string key="settings.window_hover_border.title">Pencere butonu hover çerçevesi</string>
+    <string key="settings.window_hover_border.desc">Kapat butonunda kırmızı, küçült ve tam ekran butonlarında mavi pencere çerçevesi gösterir.</string>
+
+    <string key="settings.accent.title">Vurgu rengi</string>
+    <string key="settings.accent.desc">Task Manager yeşili, otomatik OS vurgusu (Windows/GNOME/KDE) veya renk çarkı ile özel renk seçin.</string>
+    <string key="option.accent.task_manager_green">Task Manager Yeşili (#4CC24E)</string>
+    <string key="option.accent.system_auto">Sistem Vurgusu (Otomatik)</string>
+    <string key="option.accent.windows_default">Windows Varsayılanı (#0078D4)</string>
+    <string key="option.accent.gnome_default">GNOME Varsayılanı (#3584E4)</string>
+    <string key="option.accent.kde_default">KDE Varsayılanı (#3DAEE9)</string>
+    <string key="option.accent.custom">Özel (Renk Çarkı)</string>
+    <string key="settings.accent.open_wheel">Renk çarkını aç</string>
+    <string key="dialog.color_wheel.title">Renk Çarkı</string>
+    <string key="dialog.color_wheel.brightness">Parlaklık</string>
+    <string key="dialog.color_wheel.hex">HEX</string>
+    <string key="dialog.color_wheel.ok">Uygula</string>
+    <string key="dialog.color_wheel.cancel">İptal</string>
+    <string key="accent.green">Yeşil (Varsayılan)</string>
+    <string key="accent.blue">Mavi</string>
+
+    <string key="settings.animations.title">Panel ve geçiş animasyonları</string>
+    <string key="settings.animations.desc">Sekme geçişleri, akordeon açılışları ve anahtar hareketlerinde akıcı animasyon kullanır.</string>
+
+    <!-- Bölüm 2: AI Müdahale & Bellek Eşikleri -->
+    <string key="settings.intervention.title">Müdahale modu (OOM durumları hariç)</string>
+    <string key="settings.intervention.desc">Bellek yükseldiğinde öneri onay akışını, otomatik kapatmayı veya hiç kapatmamayı seçin.</string>
+    <string key="option.intervention.ask_user">Kullanıcıya Sor</string>
+    <string key="option.intervention.auto">Otomatik</string>
+    <string key="option.intervention.never_close">Hiç Kapatma</string>
+
+    <string key="settings.ram_warning.title">RAM uyarı eşiği (%)</string>
+    <string key="settings.ram_warning.desc">Bu yüzde aşıldığında AI analiz motoru kapatılabilir süreçleri değerlendirmeye alır.</string>
+
+    <string key="settings.ram_critical.title">RAM kritik / OOM eşiği (%)</string>
+    <string key="settings.ram_critical.desc">Sistemin kilitlenmesini önlemek için acil koruma müdahalesinin tetiklendiği üst sınır.</string>
+
+    <string key="settings.sensitivity.title">AI hassasiyet modu</string>
+    <string key="settings.sensitivity.desc">Anomali skoru ve bellek büyüme trendi hesaplamasındaki tepki duyarlılığı.</string>
+    <string key="option.sensitivity.conservative">Muhafazakâr</string>
+    <string key="option.sensitivity.balanced">Dengeli</string>
+    <string key="option.sensitivity.aggressive">Agresif</string>
+
+    <string key="settings.idle.title">Arka plan bekleme süresi</string>
+    <string key="settings.idle.desc">Bir uygulamanın kapatma adayı sayılması için arka planda hareketsiz kalacağı süre.</string>
+    <string key="option.idle.10">10 dk</string>
+    <string key="option.idle.30">30 dk</string>
+    <string key="option.idle.60">1 saat</string>
+
+    <string key="settings.scan.title">Tarama sıklığı</string>
+    <string key="settings.scan.desc">Süreç ve bellek metriklerinin arka planda ne kadar sıklıkla yenileneceğini belirler.</string>
+    <string key="option.scan.1">1 sn</string>
+    <string key="option.scan.2">2 sn</string>
+    <string key="option.scan.5">5 sn</string>
+
+    <!-- Bölüm 3: Güvenlik, Kara Liste & Koruma -->
+    <string key="settings.blacklist.title">Kara liste (öncelikli kapatma adayları)</string>
+    <string key="settings.blacklist.desc">Etkin olduğunda listedeki uygulamalar bellek baskısı altında öncelikli değerlendirilir.</string>
+    <string key="settings.blacklist.placeholder">Örn. discord.exe veya spotify</string>
+
+    <string key="settings.whitelist.title">Beyaz liste (asla kapatma)</string>
+    <string key="settings.whitelist.desc">Kapatılmamasını istediğiniz kendi uygulamalarınızı ekleyin. Kritik sistem süreçleri arka planda otomatik korunur.</string>
+    <string key="settings.whitelist.placeholder">Örn. code.exe veya obs64.exe</string>
+    <string key="settings.whitelist.empty">Kullanıcı tarafından eklenen uygulama yok.</string>
+
+    <string key="accordion.add">Ekle</string>
+    <string key="accordion.remove">Kaldır</string>
+    <string key="accordion.empty">Henüz eklenmiş uygulama yok.</string>
+    <string key="accordion.item_count">({count} öğe)</string>
+
+    <string key="settings.protect.title">Sistem ve aktif pencere koruması</string>
+    <string key="settings.protect.desc">Çekirdek işletim sistemi süreçlerini ve o an odakta olan pencereyi kapatılmaya karşı korur.</string>
+
+    <string key="settings.termination.title">Kapatma yöntemi</string>
+    <string key="settings.termination.desc">Önce güvenli kapanış sinyali (terminate) göndermeyi veya doğrudan zorla sonlandırmayı seçin.</string>
+    <string key="option.termination.graceful_then_kill">Önce Yumuşak Kapat → Kill</string>
+    <string key="option.termination.direct_kill">Doğrudan Kill</string>
+
+    <!-- Bölüm 4: Sistem Entegrasyonu & Bildirimler -->
+    <string key="settings.startup_tab.title">Açılış sayfası</string>
+    <string key="settings.startup_tab.desc">Uygulama başlatıldığında en son kalınan sekmenin mi yoksa İşlemler sekmesinin mi açılacağını belirler.</string>
+    <string key="option.startup_tab.last_used">Son Kullanılan Sekme</string>
+    <string key="option.startup_tab.processes">İşlemler</string>
+
+    <string key="settings.start_os.title">İşletim sistemi ile başlat</string>
+    <string key="settings.start_os.desc">Oturum açıldığında AI Smart RAM Manager'ı arka planda otomatik olarak çalıştırır.</string>
+
+    <string key="settings.tray.title">Sistem tepsisine küçült</string>
+    <string key="settings.tray.desc">Pencere kapatıldığında uygulamayı tamamen sonlandırmak yerine tepsi simgesinde tutar.</string>
+
+    <string key="settings.gaming.title">Oyun / tam ekran modu</string>
+    <string key="settings.gaming.desc">Tam ekran oyun veya sunum sırasında bildirimleri susturup kaynak taramasını hafifletir.</string>
+
+    <string key="settings.notifications.title">Bildirim tercihleri</string>
+    <string key="settings.notifications.desc">AI bellek uyarılarının ve kapatma önerilerinin kullanıcıya nasıl gösterileceğini seçin.</string>
+    <string key="option.notifications.desktop_toast">Masaüstü Toast</string>
+    <string key="option.notifications.in_app">Uygulama İçi</string>
+    <string key="option.notifications.silent">Sessiz</string>
+
+    <!-- Bölüm 5: Telemetri & Veri Yönetimi -->
+    <string key="settings.telemetry.title">Telemetri izni</string>
+    <string key="settings.telemetry.desc">Uygulama bellek analizlerini yerel öğrenme istatistikleri için kaydetmeye izin ver.</string>
+
+    <string key="settings.retention.title">Yerel log saklama süresi</string>
+    <string key="settings.retention.desc">Disk üzerinde saklanan analiz ve müdahale kayıtlarının otomatik temizlenme süresi.</string>
+    <string key="option.retention.7d">7 Gün</string>
+    <string key="option.retention.30d">30 Gün</string>
+    <string key="option.retention.unlimited">Sınırsız</string>
+
+    <!-- Sıfırlama Butonları ve Diyaloglar -->
+    <string key="settings.reset_all_btn">Ayarları Varsayılana Sıfırla</string>
+    <string key="settings.reset_ai_btn">AI Verisini Sıfırla</string>
+    <string key="settings.reset_ai_done">AI öğrenme ve yerel telemetri verileri sıfırlandı.</string>
+    <string key="dialog.reset_all.title">Ayarları Sıfırla</string>
+    <string key="dialog.reset_all.body">Tüm ayarlar varsayılan değerlere döndürülecek. Devam etmek istiyor musunuz?</string>
+    <string key="dialog.reset_ai.title">AI Verisini Sıfırla</string>
+    <string key="dialog.reset_ai.body">Öğrenilen bellek kullanım geçmişi ve analiz istatistikleri sıfırlanacak. Devam etmek istiyor musunuz?</string>
+
+    <!-- İşlemler Görünümü (Kalıp A) -->
+    <string key="processes.title">İşlemler</string>
+    <string key="processes.new_task">Yeni Görev Çalıştır</string>
+    <string key="processes.end_task">Görevi Sonlandır</string>
+    <string key="processes.force_kill">Zorla Sonlandır</string>
+    <string key="processes.refresh">Yenile</string>
+    <string key="processes.open_location">Dosya Konumunu Aç</string>
+    <string key="processes.col.name">Ad</string>
+    <string key="processes.col.pid">PID</string>
+    <string key="processes.col.publisher">Yayımcı</string>
+    <string key="processes.col.status">Durum</string>
+    <string key="processes.col.cpu">CPU</string>
+    <string key="processes.col.memory">Bellek</string>
+    <string key="processes.col.disk">Disk</string>
+    <string key="processes.col.network">Ağ</string>
+    <string key="processes.col.gpu">GPU</string>
+    <string key="processes.group.apps">Uygulamalar</string>
+    <string key="processes.group.background">Arka Plan İşlemleri</string>
+    <string key="processes.summary">{count} işlem  •  CPU: %{cpu}  •  Bellek: %{mem} ({used} / {total} GB)  •  Disk: {disk} MB/s  •  Ağ: {net} Mbps  •  GPU: {gpu}</string>
+    <string key="processes.tooltip.pid">PID</string>
+    <string key="processes.tooltip.path">Yol</string>
+    <string key="processes.msg.launched">{cmd} başlatıldı (PID {pid}).</string>
+    <string key="processes.msg.terminated">{name} (PID {pid}) sonlandırıldı.</string>
+    <string key="processes.msg.access_denied">{name} (PID {pid}) sonlandırılamadı: Erişim reddedildi (yönetici izni gerekebilir).</string>
+    <string key="processes.msg.not_found">{name} (PID {pid}) artık çalışmıyor.</string>
+    <string key="processes.msg.no_file_location">Bu işlem için erişilebilir dosya yolu bulunamadı.</string>
+    <string key="processes.msg.run_dialog_failed">Sistem Çalıştır penceresi açılamadı.</string>
+    <string key="processes.run_fallback.title">Görev Başlat</string>
+    <string key="processes.run_fallback.prompt">Çalıştırılacak komutu girin:</string>
+    <string key="processes.protect.title">Korumalı Süreç Uyarısı</string>
+    <string key="processes.protect.body">"{name}" (PID {pid}) korumalı bir sistem veya beyaz liste sürecidir ({reason}). Yine de sonlandırmak istiyor musunuz?</string>
+    <string key="processes.protect.reason.critical_system">Kritik sistem süreci</string>
+    <string key="processes.protect.reason.whitelist">Beyaz listede</string>
+    <string key="processes.protect.reason.active_window">Aktif odak penceresi</string>
+    <string key="processes.protect.reason.self">Mevcut uygulama</string>
+
+    <!-- Performans & AI Görünümü (Kalıp B) -->
+    <string key="performance.title">Performans</string>
+    <string key="performance.resource.cpu">CPU</string>
+    <string key="performance.resource.memory">Bellek</string>
+    <string key="performance.resource.disk">Disk</string>
+    <string key="performance.resource.network">Ağ</string>
+    <string key="performance.resource.gpu">GPU</string>
+    <string key="performance.time_60s">60 saniye</string>
+    <string key="performance.unit.kb_s">KB/sn</string>
+    <string key="performance.unit.mb_s">MB/sn</string>
+    <string key="performance.unit.kbit_s">Kb/sn</string>
+    <string key="performance.unit.mbit_s">Mb/sn</string>
+    <string key="performance.bool.yes">Evet</string>
+    <string key="performance.bool.no">Hayır</string>
+    <string key="performance.virt.enabled">Etkin</string>
+    <string key="performance.virt.disabled">Devre dışı</string>
+    <string key="performance.virt.unknown">—</string>
+    <string key="performance.metric.in_use">Kullanımda</string>
+    <string key="performance.metric.available">Kullanılabilir</string>
+    <string key="performance.metric.ai_candidate">AI Tasarruf Adayı</string>
+    <string key="performance.cpu.utilization">Kullanım</string>
+    <string key="performance.cpu.speed">Hız</string>
+    <string key="performance.cpu.processes">İşlemler</string>
+    <string key="performance.cpu.threads">İş parçacıkları</string>
+    <string key="performance.cpu.handles">Tanıtıcılar</string>
+    <string key="performance.cpu.uptime">Çalışma zamanı</string>
+    <string key="performance.cpu.base_speed">Temel hız</string>
+    <string key="performance.cpu.sockets">Yuvalar</string>
+    <string key="performance.cpu.cores">Çekirdekler</string>
+    <string key="performance.cpu.logical">Mantıksal işlemciler</string>
+    <string key="performance.cpu.virtualization">Sanallaştırma</string>
+    <string key="performance.mem.composition">Bellek bileşimi</string>
+    <string key="performance.mem.composition_tooltip">Kullanımda: {used} GB  •  Önbellek: {cached} GB  •  Boş: {free} GB</string>
+    <string key="performance.mem.committed">Tamamlanan</string>
+    <string key="performance.mem.cached">Önbelleğe alınmış</string>
+    <string key="performance.mem.paged_pool">Disk belleği havuzu</string>
+    <string key="performance.mem.nonpaged_pool">Disk belleği olmayan havuz</string>
+    <string key="performance.mem.speed">Hız</string>
+    <string key="performance.mem.slots">Kullanılan yuvalar</string>
+    <string key="performance.mem.form_factor">Form faktörü</string>
+    <string key="performance.mem.total_capacity">Toplam kapasite</string>
+    <string key="performance.disk.active_time">Etkinlik süresi</string>
+    <string key="performance.disk.transfer_rate">Disk aktarım hızı</string>
+    <string key="performance.disk.read_speed">Okuma hızı</string>
+    <string key="performance.disk.write_speed">Yazma hızı</string>
+    <string key="performance.disk.capacity">Kapasite</string>
+    <string key="performance.disk.formatted">Biçimlendirilmiş</string>
+    <string key="performance.disk.system_disk">Sistem diski</string>
+    <string key="performance.disk.type">Tür</string>
+    <string key="performance.disk.mini_summary">{type} • %{pct}</string>
+    <string key="performance.net.send">Gönder</string>
+    <string key="performance.net.receive">Al</string>
+    <string key="performance.net.adapter">Bağdaştırıcı adı</string>
+    <string key="performance.net.conn_type">Bağlantı türü</string>
+    <string key="performance.net.ipv4">IPv4 adresi</string>
+    <string key="performance.net.ipv6">IPv6 adresi</string>
+    <string key="performance.net.ssid">SSID</string>
+    <string key="performance.net.signal">Sinyal gücü</string>
+    <string key="performance.gpu.3d">3D</string>
+    <string key="performance.gpu.copy">Copy</string>
+    <string key="performance.gpu.encode">Video Encode</string>
+    <string key="performance.gpu.decode">Video Decode</string>
+    <string key="performance.gpu.dedicated">Adanmış GPU belleği</string>
+    <string key="performance.gpu.shared">Paylaşılan GPU belleği</string>
+    <string key="performance.gpu.utilization">Kullanım</string>
+    <string key="performance.gpu.temperature">GPU Sıcaklığı</string>
+    <string key="performance.gpu.driver_version">Sürücü sürümü</string>
+    <string key="performance.gpu.driver_date">Sürücü tarihi</string>
+
+    <!-- AI Sınıflandırma & Temizleme Görünümü -->
+    <string key="ai.title">AI</string>
+    <string key="ai.mode.label">Mod</string>
+    <string key="ai.mode.ask_user">Kullanıcıya Sor</string>
+    <string key="ai.mode.auto">Otomatik</string>
+    <string key="ai.mode.never_close">Hiç Kapatma</string>
+    <string key="ai.action.clean_recommended">Önerilenleri Temizle</string>
+    <string key="ai.action.end_selected">Seçileni Kapat</string>
+    <string key="ai.action.refresh">Yenile</string>
+    <string key="ai.view.live">Çalışan Süreçler</string>
+    <string key="ai.view.catalog">Veritabanı</string>
+    <string key="ai.filter.all">Tümü</string>
+    <string key="ai.class.untouchable">Dokunulmaz</string>
+    <string key="ai.class.essential">Gerekli</string>
+    <string key="ai.class.unnecessary">Gereksiz (Önerilen)</string>
+    <string key="ai.class.unknown">Bilinmeyen</string>
+    <string key="ai.card.reclaimable">Kazanılabilir: {mb} MB</string>
+    <string key="ai.col.app">Uygulama</string>
+    <string key="ai.col.pid">PID</string>
+    <string key="ai.col.process_names">Süreç Adları</string>
+    <string key="ai.col.company">Şirket</string>
+    <string key="ai.col.classification">Sınıflandırma</string>
+    <string key="ai.col.memory">Bellek</string>
+    <string key="ai.col.reason">Açıklama</string>
+    <string key="ai.summary">{total} süreç  •  Dokunulmaz: {untouchable}  •  Gerekli: {essential}  •  Gereksiz: {unnecessary} ({mb} MB kazanılabilir)</string>
+    <string key="ai.summary.catalog">Veritabanında {total} uygulama kaydı ({untouchable} dokunulmaz, {essential} gerekli, {unnecessary} gereksiz)</string>
+    <string key="ai.msg.none_recommended">Kapatılması önerilen gereksiz uygulama bulunamadı.</string>
+    <string key="ai.msg.never_close_hint">Hiç Kapatma modu etkin: OOM kritik durumu dışında otomatik kapatma ve kapatma önerisi devre dışı.</string>
+    <string key="ai.msg.untouchable_blocked">"{name}" dokunulmaz olarak sınıflandırıldı; AI bu sürece asla müdahale etmez.</string>
+    <string key="ai.msg.cleaned">{count} gereksiz süreç kapatıldı (~{mb} MB bellek boşaltıldı).</string>
+    <string key="ai.msg.cleaned_partial">{count} süreç kapatıldı (~{mb} MB), {failed} süreç yetki veya koruma nedeniyle kapatılamadı.</string>
+    <string key="ai.msg.terminated">{name} (PID {pid}) kapatıldı.</string>
+    <string key="ai.engine.oom_title">Acil OOM Bellek Koruması</string>
+    <string key="ai.engine.oom_body">Kritik bellek eşiği aşıldı: {count} gereksiz süreç kapatıldı (~{mb} MB).</string>
+    <string key="ai.engine.auto_title">Otomatik Bellek Temizliği</string>
+    <string key="ai.engine.auto_body">{count} gereksiz arka plan süreci kapatıldı (~{mb} MB).</string>
+    <string key="ai.engine.prompt_title">Bellek Kullanımı Yüksek</string>
+    <string key="ai.engine.prompt_body">%{ram} bellek kullanımda. {count} gereksiz süreç kapatılarak ~{mb} MB boşaltılsın mı?</string>
+    <string key="ai.engine.approve">Onayla ve Temizle</string>
+    <string key="ai.engine.dismiss">Ertele</string>
+    <string key="ai.view.history">Müdahale Geçmişi</string>
+    <string key="ai.reclaimed.badge">Kurtarılan: {mb} MB ({count} müdahale)</string>
+    <string key="ai.history.col.time">Zaman</string>
+    <string key="ai.history.col.trigger">Tetikleyici</string>
+    <string key="ai.history.col.processes">Kapatılan Süreçler</string>
+    <string key="ai.history.col.freed">Kurtarılan</string>
+    <string key="ai.history.col.status">Durum</string>
+    <string key="ai.history.empty">Henüz otomatik veya OOM müdahale kaydı yok.</string>
+    <string key="ai.history.trigger.oom_critical">Acil OOM</string>
+    <string key="ai.history.trigger.auto">Otomatik</string>
+    <string key="ai.history.trigger.ask_user">Onaylı</string>
+    <string key="ai.history.status.ok">Başarılı</string>
+    <string key="ai.history.status.partial">{failed} başarısız</string>
+    <string key="ai.dialog.approval.title">Yüksek RAM Müdahale Onayı</string>
+    <string key="ai.dialog.approval.subtitle">Bellek kullanımı %{ram}. Aşağıdaki {count} gereksiz süreç kapatılarak yaklaşık {mb} MB kurtarılabilir.</string>
+    <string key="ai.dialog.approval.approve_btn">Onayla ve Kapat</string>
+    <string key="ai.dialog.approval.dismiss_btn">Ertele</string>
+    <string key="ai.dialog.approval.details_btn">Detaylar</string>
+    <string key="pm.msg.terminated">{name} (PID {pid}) sonlandırıldı.</string>
+    <string key="pm.msg.force_terminated">{name} (PID {pid}) zorla sonlandırıldı.</string>
+    <string key="pm.msg.not_found">{name} (PID {pid}) artık çalışmıyor.</string>
+    <string key="pm.msg.access_denied">{name} (PID {pid}) sonlandırılamadı: Erişim reddedildi (yönetici izni gerekebilir).</string>
+    <string key="pm.msg.error">{name} (PID {pid}) sonlandırılamadı: {error}</string>
+    <string key="ai.dialog.confirm_clean.title">AI Bellek Temizliği Onayı</string>
+    <string key="ai.dialog.confirm_clean.body">Aşağıdaki {count} gereksiz süreç kapatılarak yaklaşık {mb} MB bellek boşaltılacak:\n\n{names}\n\nDevam etmek istiyor musunuz?</string>
+    <string key="ai.action.update_db">Veritabanını Güncelle</string>
+
+    <!-- Veritabanı Güncelleme Durumları (SHA-256) -->
+    <string key="db.update.card.title">Uygulama veritabanı güncellemesi</string>
+    <string key="db.update.card.desc">GitHub deposundaki SHA-256 özetini denetleyerek yerel sınıflandırma veritabanını güncel tutar.</string>
+    <string key="db.update.btn">Denetle / Güncelle</string>
+    <string key="db.update.status.idle">Denetlenmedi</string>
+    <string key="db.update.status.checking">Güncelleniyor...</string>
+    <string key="db.update.status.downloading">İndiriliyor...</string>
+    <string key="db.update.status.up_to_date">Veritabanı güncel</string>
+    <string key="db.update.status.updated">Güncellendi ({count} kayıt)</string>
+    <string key="db.update.status.network_error">Bağlantı hatası</string>
+    <string key="db.update.status.hash_mismatch">Doğrulama hatası (SHA-256)</string>
+    <string key="db.update.status.invalid_data">Geçersiz veritabanı dosyası</string>
+    <string key="db.update.status.write_error">Yazma hatası</string>
+    <string key="db.update.msg.downloading">Veritabanı GitHub üzerinden indiriliyor...</string>
+    <string key="db.update.msg.download_failed_retry">Veritabanı indirilemedi, tekrar dene</string>
+    <string key="db.update.tooltip.source">Kaynak: {url}</string>
+
+    <!-- Başlangıç Uygulamaları Görünümü (Kalıp A) -->
+    <string key="startup.title">Başlangıç Uygulamaları</string>
+    <string key="startup.enable">Etkinleştir</string>
+    <string key="startup.disable">Devre Dışı Bırak</string>
+    <string key="startup.open_location">Dosya Konumunu Aç</string>
+    <string key="startup.refresh">Yenile</string>
+    <string key="startup.col.name">Ad</string>
+    <string key="startup.col.publisher">Yayımcı</string>
+    <string key="startup.col.status">Durum</string>
+    <string key="startup.col.impact">Başlangıç Etkisi</string>
+    <string key="startup.status.enabled">Etkin</string>
+    <string key="startup.status.disabled">Devre dışı</string>
+    <string key="startup.impact.high">Yüksek</string>
+    <string key="startup.impact.medium">Orta</string>
+    <string key="startup.impact.low">Düşük</string>
+    <string key="startup.impact.none">Ölçülmedi</string>
+    <string key="startup.summary">{total} başlangıç uygulaması ({enabled} etkin, {disabled} devre dışı)</string>
+    <string key="startup.empty">Başlangıç uygulaması bulunamadı.</string>
+    <string key="startup.no_file_location">Bu öğe için erişilebilir dosya yolu bulunamadı.</string>
+    <string key="startup.admin_required_hint">Sistem genelindeki (HKLM) bu kaydı değiştirmek için uygulamayı yönetici olarak çalıştırın.</string>
+    <string key="startup.tooltip.source">Kaynak</string>
+    <string key="startup.tooltip.command">Komut</string>
+    <string key="startup.loading">Başlangıç uygulamaları taranıyor...</string>
+    <string key="startup.msg.enabled">{name} etkinleştirildi.</string>
+    <string key="startup.msg.disabled">{name} devre dışı bırakıldı.</string>
+    <string key="startup.msg.uwp_denied">UWP başlangıç durumu güncellenemedi (erişim reddedildi): {error}</string>
+    <string key="startup.msg.uwp_error">UWP başlangıç durumu güncellenemedi: {error}</string>
+    <string key="startup.msg.invalid_entry">Geçersiz Windows başlangıç kaydı.</string>
+    <string key="startup.msg.update_error">Başlangıç durumu güncellenemedi: {error}</string>
+    <string key="startup.msg.invalid_xdg">Geçersiz XDG Autostart kaydı.</string>
+    <string key="startup.msg.read_error">Masaüstü dosyası okunamadı: {error}</string>
+    <string key="startup.msg.write_error">Başlangıç dosyası yazılamadı: {error}</string>
+
+    <!-- Sistem Tepsisi ve Bildirimler -->
+    <string key="tray.show">Göster</string>
+    <string key="tray.hide">Gizle</string>
+    <string key="tray.quit">Çıkış</string>
+    <string key="tray.minimized_title">AI Smart RAM Manager</string>
+    <string key="tray.minimized_body">Uygulama arka planda sistem tepsisinde çalışmaya devam ediyor.</string>
+    <string key="notify.close">Kapat</string>
+</translations>

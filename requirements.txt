@@ -1,0 +1,14 @@
+# GUI & Charts (Cross-Platform: Windows & Linux)
+PySide6>=6.8.0
+
+# System & Process Monitoring (Cross-Platform)
+psutil>=6.1.0
+
+# Windows Process Company/Publisher Metadata (Windows only)
+pywin32>=308; sys_platform == "win32"
+
+# Environment Config
+python-dotenv>=1.0.1
+
+# Testing
+pytest>=8.3.0

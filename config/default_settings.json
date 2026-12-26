@@ -1,0 +1,83 @@
+{
+  "app": {
+    "name": "AI Smart RAM Manager",
+    "language": "tr",
+    "startup_tab_mode": "last_used",
+    "last_active_tab": "processes"
+  },
+  "appearance": {
+    "theme_mode": "dark",
+    "accent_source": "task_manager_green",
+    "accent_color": "#4CC24E",
+    "custom_accent_color": "#4CC24E",
+    "window_hover_border_enabled": true,
+    "animations_enabled": true
+  },
+  "ai": {
+    "intervention_mode": "ask_user",
+    "ram_warning_percent": 75,
+    "ram_critical_oom_percent": 90,
+    "sensitivity_mode": "balanced",
+    "background_idle_minutes": 30,
+    "scan_interval_seconds": 1
+  },
+  "security": {
+    "blacklist_enabled": true,
+    "blacklist_apps": [],
+    "whitelist_apps": [
+      "System",
+      "System Idle Process",
+      "Registry",
+      "smss.exe",
+      "csrss.exe",
+      "wininit.exe",
+      "services.exe",
+      "lsass.exe",
+      "svchost.exe",
+      "explorer.exe",
+      "dwm.exe",
+      "systemd",
+      "init",
+      "kthreadd",
+      "Xorg",
+      "wayland",
+      "gnome-shell",
+      "plasmashell"
+    ],
+    "protect_system_and_active_window": true,
+    "termination_method": "graceful_then_kill"
+  },
+  "system": {
+    "start_with_os": false,
+    "minimize_to_tray": true,
+    "gaming_fullscreen_mode": true,
+    "notification_preference": "desktop_toast"
+  },
+  "data": {
+    "app_database_path": "AI_Smart_RAM_Manager_DataBase/app_database.json",
+    "telemetry_enabled": true,
+    "local_log_retention": "30d"
+  },
+  "ui": {
+    "processes_column_widths": {
+      "name": 240,
+      "pid": 76,
+      "publisher": 175,
+      "cpu": 82,
+      "memory": 135,
+      "disk": 92,
+      "network": 92,
+      "gpu": 82
+    },
+    "processes_column_order": [
+      "name",
+      "pid",
+      "publisher",
+      "cpu",
+      "memory",
+      "disk",
+      "network",
+      "gpu"
+    ]
+  }
+}

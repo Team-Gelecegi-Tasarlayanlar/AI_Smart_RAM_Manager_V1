@@ -1,0 +1,57 @@
+# Virtual environments
+.venv/
+.venv-linux/
+venv/
+env/
+
+# Python cache & test artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+
+# Build & release artifacts
+dist/
+releases/
+build/
+!build/ai_smart_ram_manager.spec
+!build/ai_smart_ram_manager_setup.spec
+*.deb
+*.AppImage
+*.msi
+*.exe
+
+# User-specific settings, downloaded local database & cache
+config/settings.json
+AI_Smart_RAM_Manager_DataBase/
+*.db
+*.sqlite*
+*.tmp
+
+# Secrets, environment & credentials
+.env
+.env.*
+*credentials*.json
+*secret*.json
+*.key
+*.pem
+*.pfx
+*.p12
+
+# Logs
+logs/
+*.log
+
+# IDE / OS
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
